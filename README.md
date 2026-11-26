@@ -11,7 +11,6 @@ An enterprise-grade, financial-grade rights validation, viewership metering, and
 - 📝 **[Design Document (Markdown)](DESIGN_DOCUMENT.md)** — Version-controlled markdown source of the system design specification.
 - 📋 **[Decision Log (ADRs)](DECISION_LOG.md)** — Formal Architecture Decision Records (ADR-001 through ADR-011) covering all technical, mathematical, and business choices.
 - 🧪 **[Full Test Suite Guide](TEST_SUITE.md)** — Test taxonomy, coverage matrix, and breakdown of all 146 unit, integration, and planted scenario tests.
-- 🎬 **[5-Minute Demo Video Script](DEMO_SCRIPT.md)** — Timecoded voiceover script with visual cue breakdowns and presenter setup instructions.
 
 ---
 
@@ -41,7 +40,6 @@ ott_engine/
 ├── Design_Document_PS090.pdf          # Professional compiled PDF design document
 ├── DECISION_LOG.md                    # Architecture Decision Records (ADR-001 to ADR-011)
 ├── TEST_SUITE.md                      # Comprehensive test suite catalog & verification guide
-├── DEMO_SCRIPT.md                     # 5-minute video demonstration script
 ├── sample_data/                       # Official T019-PS-090 sample dataset
 │   ├── README.md                      # Official evaluation specification & planted edge-case dictionary
 │   ├── territories.csv                # 4 territories with fixed UTC offsets (IN, US, SG, AE)
